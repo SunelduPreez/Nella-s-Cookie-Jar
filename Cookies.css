@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #FEF9E8;
+}
+
+header {
+    background-color: #E87A95;
+    padding: 20px;
+}
+
+footer {
+    background-color: #F6AEBC;
+    padding: 20px;
+    margin-top: auto;
+}
+
+img {
+    height: 40vh;
+    width: auto;
+    margin: auto;
+}
