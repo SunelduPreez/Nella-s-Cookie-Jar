@@ -2,7 +2,7 @@
 <html lang="eng">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="wirdth=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Nella's Cookie Jar</title>
         <link rel="stylesheet" href="Cookies.css">
     </head>
@@ -15,6 +15,8 @@
                 <button class="nav-buttons">Shop</button>
                 <button class="nav-buttons">Contact Us</button>
             </nav>
+
+            <img class="Cart" src="Cart.png">
         </header>
 
         <img class="Info" src="Logo (2).PNG">
@@ -28,7 +30,55 @@
             </p>
 
             <h1>Our Best Sellers</h1>
+
+            ...
         </main>
+
+        <hr>
+        <h1>Choose a cookie:</h1>
+        <div class="cookieType-container">
+            <a href="Gourmet.html" class="cookie-card">
+                <img src="Gourmet.jpeg">
+                <h3>Gourmet</h3>
+            </a>
+
+            <a href="Everyday.html" class="cookie-card">
+                <img src="Everyday.jpeg">
+                <h3>Everyday</h3>
+            </a>
+
+            <a href="Classics.html" class="cookie-card">
+                <img src="Classics.jpeg">
+                <h3>Classics</h3>
+            </a>
+        </div>
+
+        <section class="cart-section">
+            <h1>Cart</h1>
+
+            <div class="cart-items">
+                <div class="cart-item">
+                    <span class="item-name">Gourmet cookie (x2)</span>
+                    <span class="item-price">R50.00</span>
+                </div>
+
+                <div class="cart-item">
+                    <span class="item-name">Classic Shortbread (x1)</span>
+                    <span class="item-price">R20.00</span>
+                </div>
+            </div>
+
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="total-price">R70.00</span>
+            </div>
+
+            <div class="cart-buttons">
+                <button class="clear-btn">Clear Cart</button>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+
+        </section>
     
         <footer>
             <p>&copy; 2026 Nella's Cookie Jar</p>
